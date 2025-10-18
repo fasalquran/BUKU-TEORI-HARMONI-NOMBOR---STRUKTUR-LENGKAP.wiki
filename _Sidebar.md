@@ -1,5 +1,4 @@
 Buku Membingungkan: Meneroka Dunia Nombor yang Menarik 
-Buku Membingungkan: Meneroka Dunia Nombor yang Menarik 
 Mukadimah
 Selamat datang ke Buku Membingungkan, di mana kita menyelidiki misteri nombor melalui teka-teki yang menarik, soalan yang mencabar, dan kebijaksanaan abadi. Buku ini direka untuk mencabar minda anda, membangkitkan rasa ingin tahu, dan memberikan pandangan baru ke dalam dunia matematik. Setiap bab dipenuhi dengan teka-teki, petikan hikmah, dan penjelasan terperinci yang meneroka "mengapa" dan "bagaimana" di sebalik konsep matematik. Dengan penambahan bab-bab baru, buku ini kini merangkumi bukan sahaja teori asas tetapi juga aplikasi praktikal dalam sains moden, teknologi, ekonomi, biologi, dan seni. Mari kita mulakan perjalanan yang menarik ini bersama-sama!
 Bab 1: Pengenalan kepada Sifat Nombor
@@ -497,5 +496,4 @@ Bolehkah anda menulis peraturan L-system ringkas untuk menjana pokok fraktal?
 Bagaimana fraktal digunakan dalam penjanaan landskap digital?
 Kesimpulan
 Buku Membingungkan: Meneroka Dunia Nombor yang Menarik kini merangkumi spektrum luas matematik, daripada sifat nombor asas hingga aplikasi canggih dalam fizik kuantum, ekonomi, biologi, dan seni. Setiap bab menggabungkan teka-teki yang mencabar minda, petikan hikmah yang memberi inspirasi, dan wawasan novel yang menunjukkan bagaimana matematik meresap ke dalam setiap aspek kehidupan kita. Bahagian "Menyelam Lebih Dalam" menawarkan penerokaan mendalam, menghubungkan konsep matematik dengan teknologi moden, fenomena semula jadi, dan ekspresi kreatif. Kami berharap buku ini bukan sahaja mencabar pemikiran anda tetapi juga membangkitkan rasa kagum terhadap keindahan dan kuasa nombor. Teruskan meneroka, bertanya, dan mencari corak dalam alam semesta!
-
 
